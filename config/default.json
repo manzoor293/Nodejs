@@ -1,3 +1,5 @@
 {
-  "mongoURI": "mongodb+srv://manzoor:manzoor123@cluster0.uwsryz2.mongodb.net/?appName=Cluster0"
+  "mongoURI": "mongodb+srv://manzoor:manzoor123@cluster0.uwsryz2.mongodb.net/?appName=Cluster0",
+  "jwtSecret": "mysecrettoken"
 }
+
