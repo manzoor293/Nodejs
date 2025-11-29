@@ -71,9 +71,7 @@ router.post("/",[
 
 
         // Return jsonWebtoken
-
-
-        res.send("User Registered");
+        // res.send("User Registered");
 
     }
     catch(err){
